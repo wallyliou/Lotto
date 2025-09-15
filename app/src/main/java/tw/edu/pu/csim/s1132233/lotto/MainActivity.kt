@@ -6,6 +6,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -34,10 +35,20 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Play ( modifier: Modifier = Modifier) {
     var a=(1..100).random()
+
     Text(
         text = "樂透數字(1-100)為 $a!",
         modifier = modifier
     )
+    Button(
+
+        onClick = { a = (1..100).random() }
+
+    ) {
+
+        Text("重新產生樂透碼")
+
+    }
 }
 
 
